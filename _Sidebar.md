@@ -1,14 +1,4 @@
-**[honeyonsys](http://honeyonsys.github.io)**
+**[honeyonsys - freelance web developer](http://honeyonsys.github.io)**
 
-freelance web developer
 
-Want to start a web project with me.
-
-contact me on 
-
-Skype: honeyonsys1
-
-Email: honeyonsys@gmail.com
-
-Call : 917087196464
-
+![freelance web developer](http://honeyonsys.github.io/wordpressplugins/honeyonsys_sidebar.png)
