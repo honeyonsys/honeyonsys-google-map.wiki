@@ -8,7 +8,7 @@ contact me on
 
 Skype: honeyonsys1
 
-email: honeyonsys@gmail.com
+Email: honeyonsys@gmail.com
 
 Call : 917087196464
 
